@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_root">#0B1120</color>
+    <color name="bg_sidebar">#0F172A</color>
+    <color name="bg_card">#162033</color>
+    <color name="bg_card_focused">#1E2E4A</color>
+    <color name="accent">#38BDF8</color>
+    <color name="accent_soft">#1D4ED8</color>
+    <color name="text_primary">#F8FAFC</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="text_muted">#64748B</color>
+    <color name="progress_bg">#334155</color>
+    <color name="favorite_star">#FACC15</color>
+    <color name="osd_bg">#D90B1120</color>
+</resources>
